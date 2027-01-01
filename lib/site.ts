@@ -137,18 +137,6 @@ export type Product = {
 
 export const products: Product[] = [
   {
-    slug: "taskers-ghana",
-    name: "Taskers Ghana",
-    url: "https://www.taskergh.com",
-    tagline: "A marketplace connecting customers with verified taskers across Ghana.",
-    forWho: "Customers who need a job done, and skilled taskers and businesses looking for work.",
-    features: [
-      "Separate portals for taskers and for customers",
-      "Identity verification, so customers know who they're hiring",
-      "Business profiles taskers manage themselves",
-    ],
-  },
-  {
     slug: "smartsukuu",
     name: "SmartSukuu",
     url: "https://www.smartsukuu.com",
@@ -160,6 +148,19 @@ export const products: Product[] = [
       "Grading scales, marks entry and end-of-term report cards, built for Ghana's GES grades and BECE aggregates",
       "A parent app for arrivals, fees, reports and messages, and a staff app for registers, the gate and marks",
       "Payroll with SSNIT and PAYE worked out automatically, payslips and a money book",
+    ],
+  },
+  {
+    slug: "ayah-trail",
+    name: "Ayah Trail",
+    url: "https://www.ayahtrail.com",
+    tagline: "A free adventure game that teaches children to read the Quran, one letter at a time.",
+    forWho: "Children learning Arabic letters and reading, with their parents and teachers, and adults starting out.",
+    features: [
+      "Lessons and trials that teach the letters, vowel signs, joining and short surahs, through quests in a village",
+      "An adult mode with the same lessons and no game, with its own progress",
+      "A progress report for parents: the week's practice, and the letters to work on",
+      "No adverts, and it can be played without an account",
     ],
   },
 ];
